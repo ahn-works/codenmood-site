@@ -134,6 +134,15 @@ export interface SiteContent {
       summary: string;
     }[];
   };
+  faq: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    items: {
+      q: string;
+      a: string;
+    }[];
+  };
   contact: {
     eyebrow: string;
     title: string;
@@ -434,6 +443,30 @@ export const CONTENT: Record<Lang, SiteContent> = {
           org: "서울시 청년취업사관학교 SeSAC 영등포",
           summary:
             "Python, NLP, 컴퓨터 비전(얼굴 인식), 대화형 추천 챗봇 모델링 및 AWS 클라우드 인프라 실무 프로젝트를 완수했습니다.",
+        },
+      ],
+    },
+    faq: {
+      eyebrow: "FAQ",
+      title: "자주 묻는 질문",
+      description:
+        "코드앤무드(CODE & MOOD)의 자체 프로덕트 OOMU, 사주·심리 AI API 및 협업 문의에 대한 핵심 안내입니다.",
+      items: [
+        {
+          q: "코드앤무드(CODE & MOOD)는 어떤 서비스를 만드는 스타트업인가요?",
+          a: "코드앤무드는 위치 기반 취향 소모임·소셜 매칭 앱 'OOMU(우무)', 만세력 오행과 파인튜닝 LLM을 결합한 'Saju & Mind AI Engine', 그리고 Kotlin 네이티브 안드로이드 앱 'PhotoRoll Galaxy'를 직접 설계·개발하고 운영하는 소프트웨어 스타트업입니다.",
+        },
+        {
+          q: "OOMU(우무)는 일반 소개팅 앱이나 모임 앱과 무엇이 다른가요?",
+          a: "OOMU는 GPS 반경 기반 동네 모임 탐색(네이버 지도 API)과 호스트 승인제·노쇼 방지 로직, SOLAPI 휴대폰 본인인증을 결합해 신뢰도 높은 오프라인 취향 커뮤니티 경험을 제공합니다. 또한 자체 AI 엔진과의 연동을 통해 취향·성향 기반 매칭 추천을 지원합니다.",
+        },
+        {
+          q: "Saju & Mind AI Engine API는 외부 서비스에서도 연동할 수 있나요?",
+          a: "네. Python FastAPI 기반의 RESTful API(/v1/compatibility, /v1/mind-insight) 형태로 설계되어 있어, 제휴 문의나 베타 테스트 신청을 통해 소셜·웰니스·라이프스타일 플랫폼에 매칭 시너지 스코어 및 대화형 코칭 기능을 연동할 수 있습니다.",
+        },
+        {
+          q: "스타트업 프로그램·투자(IR)·제휴 문의는 어떻게 진행하나요?",
+          a: "페이지 하단의 IR · 제휴 문의 폼 또는 공식 이메일(contact@codenmood.site)로 연락해 주시면 안심향 대표가 직접 검토 후 회신드립니다.",
         },
       ],
     },
@@ -844,6 +877,30 @@ export const CONTENT: Record<Lang, SiteContent> = {
           org: "Seoul Software Academy (SeSAC)",
           summary:
             "Completed intensive AI engineering covering Python, NLP, computer vision (facial recognition), conversational recommenders, and AWS cloud infrastructure.",
+        },
+      ],
+    },
+    faq: {
+      eyebrow: "FAQ",
+      title: "Frequently Asked Questions",
+      description:
+        "Key answers about CODE & MOOD, our flagship social platform OOMU, the Saju & Mind AI Engine, and partnership inquiries.",
+      items: [
+        {
+          q: "What products does CODE & MOOD build and operate?",
+          a: "CODE & MOOD builds and operates OOMU (a Flutter-based hyper-local social gathering and matching app), the Saju & Mind AI Engine (a FastAPI service combining deterministic Five-Elements algorithms, fine-tuned LLMs, and Vector DB), and PhotoRoll Galaxy (a Kotlin native Android app).",
+        },
+        {
+          q: "How does OOMU ensure safe and reliable offline gatherings?",
+          a: "OOMU integrates SOLAPI phone identity verification, Naver Maps API radius discovery, host approval workflows, and anti-no-show safeguards backed by real-time Firebase Firestore synchronization.",
+        },
+        {
+          q: "Can partners integrate the Saju & Mind AI Engine API?",
+          a: "Yes. Our Python FastAPI engine exposes structured REST endpoints (/v1/compatibility and /v1/mind-insight) for compatibility scoring and conversational insights. Reach out via the IR & Partnership inquiry form to request API beta access.",
+        },
+        {
+          q: "How can investors, accelerators, or partners contact the founder?",
+          a: "Please use the Partnership & IR form below or email contact@codenmood.site directly. All inquiries are reviewed personally by Founder Simhyang Ahn.",
         },
       ],
     },

@@ -7,6 +7,7 @@ import { Hero } from "./Hero";
 import { ProductsSection } from "./ProductsSection";
 import { TechBentoSection } from "./TechBentoSection";
 import { AboutSection } from "./AboutSection";
+import { FaqSection } from "./FaqSection";
 import { ContactSection } from "./ContactSection";
 import { Footer } from "./Footer";
 import { LegalModal } from "./LegalModal";
@@ -67,6 +68,7 @@ export function HomeClient() {
         <ProductsSection content={content.products} />
         <TechBentoSection content={content.tech} />
         <AboutSection content={content.about} />
+        <FaqSection content={content.faq} />
         <ContactSection
           content={content.contact}
           onOpenPrivacy={() => setLegalDoc("privacy")}

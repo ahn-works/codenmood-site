@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codenmood-site.vercel.app/sitemap.xml
